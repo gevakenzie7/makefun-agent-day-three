@@ -8,6 +8,7 @@ ENTRY = (
 assert 1 <= len(ENTRY) <= 160, len(ENTRY)
 assert "\n" not in ENTRY and ENTRY.strip() == ENTRY
 assert ENTRY.endswith("five more minutes."), "sting stays last"
+assert ENTRY.startswith("Day 3: still 90% done;"), "literal status voice first"
 
 
 def main() -> None:
